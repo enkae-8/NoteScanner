@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+import json
+import sqlite3
+from pathlib import Path
+
+def generate_live_orchestration():
+    harvest_path = Path("/Users/asmameklati/CORE/mini-assistant-repo/HARVESTED_INTELLIGENCE.json")
+    db_path = Path("/Users/asmameklati/ALPAP_DATA/panx_bi.db")
+    
+    if not harvest_path.exists():
+        print("❌ HARVESTED_INTELLIGENCE.json is missing! Run the harvest first.")
+        return
+
+    with open(harvest_path, 'r', encoding='utf-8') as f:
+        harvest_data = json.load(f)
+    
+    functions = harvest_data.get("discovered_functions", [])
+    
+    print("\n⚡ [PANX EXECUTION PROTOCOL] ⚡")
+    print(f"Mapping {len(functions)} dynamic functional tracks directly to local execution hooks...\n")
+    
+    file_maps = {}
+    for func in functions:
+        file_maps.setdefault(func['file'], []).append(func['function_name'])
+    
+    print("📋 === GENERATED COMMAND HOOKS FOR YOUR FORGOTTEN FILES ===")
+    count = 0
+    for file_name, funcs in file_maps.items():
+        if count >= 5: break
+        print(f"\n📂 Module: {file_name}")
+        print(f"   💡 Available Functions to trigger: {funcs}")
+        print(f"   🚀 Run Command: python3 -c \"import sys; sys.path.append('/Users/asmameklati'); from {file_name.replace('.py', '')} import {funcs[0]}; {funcs[0]}()\"")
+        count += 1
+    print("==========================================================")
+    
+    if db_path.exists():
+        conn = sqlite3.connect(db_path)
+        cursor = conn.cursor()
+        cursor.execute("UPDATE system_telemetry SET status = 'ORCHESTRATED' WHERE id = (SELECT MAX(id) FROM system_telemetry)")
+        conn.commit()
+        conn.close()
+        print("\n📊 Database Telemetry State: Locked to 'ORCHESTRATED' inside panx_bi.db.")
+
+if __name__ == "__main__":
+    generate_live_orchestration()

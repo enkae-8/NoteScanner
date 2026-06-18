@@ -1,0 +1,3262 @@
+{
+    "discovered_functions": [
+        {
+            "file": "entropy_server.py",
+            "path": "/Users/asmameklati/Desktop/000_LATENT_FIELD/FPFS_ENTROPY_DASH/entropy_server.py",
+            "function_name": "do_GET"
+        },
+        {
+            "file": "entropy_server.py",
+            "path": "/Users/asmameklati/Desktop/000_LATENT_FIELD/FPFS_ENTROPY_DASH/entropy_server.py",
+            "function_name": "log_message"
+        },
+        {
+            "file": "veloma_daemon.py",
+            "path": "/Users/asmameklati/Desktop/VVV_VELOMA_WAVE/VELOMA_FIELD/veloma_daemon.py",
+            "function_name": "__init__"
+        },
+        {
+            "file": "veloma_daemon.py",
+            "path": "/Users/asmameklati/Desktop/VVV_VELOMA_WAVE/VELOMA_FIELD/veloma_daemon.py",
+            "function_name": "manifest_to_field"
+        },
+        {
+            "file": "selection_field.py",
+            "path": "/Users/asmameklati/Desktop/PANX_REAL_APP/selection_field.py",
+            "function_name": "__init__"
+        },
+        {
+            "file": "selection_field.py",
+            "path": "/Users/asmameklati/Desktop/PANX_REAL_APP/selection_field.py",
+            "function_name": "__init__"
+        },
+        {
+            "file": "selection_field.py",
+            "path": "/Users/asmameklati/Desktop/PANX_REAL_APP/selection_field.py",
+            "function_name": "route_resources"
+        },
+        {
+            "file": "app.py",
+            "path": "/Users/asmameklati/Desktop/PANX_REAL_APP/app.py",
+            "function_name": "index"
+        },
+        {
+            "file": "app.py",
+            "path": "/Users/asmameklati/Desktop/PANX_REAL_APP/app.py",
+            "function_name": "get_status"
+        },
+        {
+            "file": "app.py",
+            "path": "/Users/asmameklati/Desktop/PANX_REAL_APP/app.py",
+            "function_name": "trigger_agent"
+        },
+        {
+            "file": "deep_harvest_engine.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/deep_harvest_engine.py",
+            "function_name": "harvest_all_forgotten_code"
+        },
+        {
+            "file": "HAJZ_DJIMNAY_CORE.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/HAJZ_DJIMNAY_CORE.py",
+            "function_name": "open_light_door"
+        },
+        {
+            "file": "meta_intelligence_hub.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/meta_intelligence_hub.py",
+            "function_name": "__init__"
+        },
+        {
+            "file": "meta_intelligence_hub.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/meta_intelligence_hub.py",
+            "function_name": "load_substrate"
+        },
+        {
+            "file": "meta_intelligence_hub.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/meta_intelligence_hub.py",
+            "function_name": "compile_project_clusters"
+        },
+        {
+            "file": "meta_intelligence_hub.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/meta_intelligence_hub.py",
+            "function_name": "enforce_database_coherence"
+        },
+        {
+            "file": "meta_intelligence_hub.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/meta_intelligence_hub.py",
+            "function_name": "run_unification"
+        },
+        {
+            "file": "lasa_context_engine.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/lasa_context_engine.py",
+            "function_name": "load_yaml"
+        },
+        {
+            "file": "lasa_context_engine.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/lasa_context_engine.py",
+            "function_name": "build_context"
+        },
+        {
+            "file": "deep_field_weaver.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/deep_field_weaver.py",
+            "function_name": "deep_weave_system"
+        },
+        {
+            "file": "panx_active_executor.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/panx_active_executor.py",
+            "function_name": "generate_live_orchestration"
+        },
+        {
+            "file": "agent_synthesis_core.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/agent_synthesis_core.py",
+            "function_name": "interactive_synthesis"
+        },
+        {
+            "file": "home_desktop_scanner.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/home_desktop_scanner.py",
+            "function_name": "scan_workspace"
+        },
+        {
+            "file": "deal_synth_app.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/deal_synth_app.py",
+            "function_name": "get_field_state"
+        },
+        {
+            "file": "deal_synth_app.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/deal_synth_app.py",
+            "function_name": "ask_llm"
+        },
+        {
+            "file": "geeny_mind_meld.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/geeny_mind_meld.py",
+            "function_name": "meld_geeny_intelligence"
+        },
+        {
+            "file": "fpfp_panx_fuser.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/fpfp_panx_fuser.py",
+            "function_name": "fuse_field_to_panx"
+        },
+        {
+            "file": "deal_synth_pro.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/deal_synth_pro.py",
+            "function_name": "get_available_models"
+        },
+        {
+            "file": "deal_synth_pro.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/deal_synth_pro.py",
+            "function_name": "get_field_coherence"
+        },
+        {
+            "file": "deal_synth_pro.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/deal_synth_pro.py",
+            "function_name": "get_geometric_pattern"
+        },
+        {
+            "file": "deal_synth_pro.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/deal_synth_pro.py",
+            "function_name": "update_field_coherence"
+        },
+        {
+            "file": "deal_synth_pro.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/deal_synth_pro.py",
+            "function_name": "ask_llm"
+        },
+        {
+            "file": "deal_synth_pro.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/deal_synth_pro.py",
+            "function_name": "add_client"
+        },
+        {
+            "file": "deal_synth_pro.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/deal_synth_pro.py",
+            "function_name": "get_all_clients"
+        },
+        {
+            "file": "deal_synth_pro.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/deal_synth_pro.py",
+            "function_name": "record_payment"
+        },
+        {
+            "file": "deal_synth_pro.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/deal_synth_pro.py",
+            "function_name": "add_deal"
+        },
+        {
+            "file": "deal_synth_pro.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/deal_synth_pro.py",
+            "function_name": "get_deals"
+        },
+        {
+            "file": "geeny_true_brain.py",
+            "path": "/Users/asmameklati/CORE/mini-assistant-repo/geeny_true_brain.py",
+            "function_name": "run_geeny_agent"
+        },
+        {
+            "file": "lord_TRINITY_PURE.py",
+            "path": "/Users/asmameklati/.field/lord_TRINITY_PURE.py",
+            "function_name": "__init__"
+        },
+        {
+            "file": "lord_TRINITY_PURE.py",
+            "path": "/Users/asmameklati/.field/lord_TRINITY_PURE.py",
+            "function_name": "load_memory"
+        },
+        {
+            "file": "lord_TRINITY_PURE.py",
+            "path": "/Users/asmameklati/.field/lord_TRINITY_PURE.py",
+            "function_name": "save_memory"
+        },
+        {
+            "file": "lord_TRINITY_PURE.py",
+            "path": "/Users/asmameklati/.field/lord_TRINITY_PURE.py",
+            "function_name": "ba_evolve"
+        },
+        {
+            "file": "lord_TRINITY_PURE.py",
+            "path": "/Users/asmameklati/.field/lord_TRINITY_PURE.py",
+            "function_name": "ren_verify"
+        },
+        {
+            "file": "lord_TRINITY_PURE.py",
+            "path": "/Users/asmameklati/.field/lord_TRINITY_PURE.py",
+            "function_name": "whisper_status"
+        },
+        {
+            "file": "lord_TRINITY_PURE.py",
+            "path": "/Users/asmameklati/.field/lord_TRINITY_PURE.py",
+            "function_name": "listen_loop"
+        },
+        {
+            "file": "lord_TRINITY_PURE.py",
+            "path": "/Users/asmameklati/.field/lord_TRINITY_PURE.py",
+            "function_name": "check_geeny_called"
+        },
+        {
+            "file": "lord_TRINITY_PURE.py",
+            "path": "/Users/asmameklati/.field/lord_TRINITY_PURE.py",
+            "function_name": "manifest_geeny"
+        },
+        {
+            "file": "ptt_controller.py",
+            "path": "/Users/asmameklati/.field/ptt_controller.py",
+            "function_name": "__init__"
+        },
+        {
+            "file": "ptt_controller.py",
+            "path": "/Users/asmameklati/.field/ptt_controller.py",
+            "function_name": "log"
+        },
+        {
+            "file": "ptt_controller.py",
+            "path": "/Users/asmameklati/.field/ptt_controller.py",
+            "function_name": "speak"
+        },
+        {
+            "file": "ptt_controller.py",
+            "path": "/Users/asmameklati/.field/ptt_controller.py",
+            "function_name": "wake_word_mode"
+        },
+        {
+            "file": "ptt_controller.py",
+            "path": "/Users/asmameklati/.field/ptt_controller.py",
+            "function_name": "push_to_talk_mode"
+        },
+        {
+            "file": "ptt_controller.py",
+            "path": "/Users/asmameklati/.field/ptt_controller.py",
+            "function_name": "always_on_mode"
+        },
+        {
+            "file": "ptt_controller.py",
+            "path": "/Users/asmameklati/.field/ptt_controller.py",
+            "function_name": "process_query"
+        },
+        {
+            "file": "ptt_controller.py",
+            "path": "/Users/asmameklati/.field/ptt_controller.py",
+            "function_name": "start"
+        },
+        {
+            "file": "ptt_controller.py",
+            "path": "/Users/asmameklati/.field/ptt_controller.py",
+            "function_name": "stop"
+        },
+        {
+            "file": "ptt_controller.py",
+            "path": "/Users/asmameklati/.field/ptt_controller.py",
+            "function_name": "save_state"
+        },
+        {
+            "file": "ptt_controller.py",
+            "path": "/Users/asmameklati/.field/ptt_controller.py",
+            "function_name": "log"
+        },
+        {
+            "file": "field_bus.py",
+            "path": "/Users/asmameklati/.field/field_bus.py",
+            "function_name": "load_json_file"
+        },
+        {
+            "file": "field_bus.py",
+            "path": "/Users/asmameklati/.field/field_bus.py",
+            "function_name": "file_lock"
+        },
+        {
+            "file": "field_bus.py",
+            "path": "/Users/asmameklati/.field/field_bus.py",
+            "function_name": "update_json_file"
+        },
+        {
+            "file": "field_bus.py",
+            "path": "/Users/asmameklati/.field/field_bus.py",
+            "function_name": "update_manifest"
+        },
+        {
+            "file": "field_bus.py",
+            "path": "/Users/asmameklati/.field/field_bus.py",
+            "function_name": "wrapped"
+        },
+        {
+            "file": "field_bus.py",
+            "path": "/Users/asmameklati/.field/field_bus.py",
+            "function_name": "updater"
+        },
+        {
+            "file": "geeny_mac_authorization_enforcer.py",
+            "path": "/Users/asmameklati/.field/geeny_mac_authorization_enforcer.py",
+            "function_name": "__init__"
+        },
+        {
+            "file": "geeny_mac_authorization_enforcer.py",
+            "path": "/Users/asmameklati/.field/geeny_mac_authorization_enforcer.py",
+            "function_name": "enforce_mac_authorization"
+        },
+        {
+            "file": "geeny_mac_authorization_enforcer.py",
+            "path": "/Users/asmameklati/.field/geeny_mac_authorization_enforcer.py",
+            "function_name": "update_voice_bridge_for_mac"
+        },
+        {
+            "file": "geeny_mac_authorization_enforcer.py",
+            "path": "/Users/asmameklati/.field/geeny_mac_authorization_enforcer.py",
+            "function_name": "create_approval_manifest"
+        },
+        {
+            "file": "HAJZ_SEAL.py",
+            "path": "/Users/asmameklati/.field/HAJZ_SEAL.py",
+            "function_name": "__init__"
+        },
+        {
+            "file": "HAJZ_SEAL.py",
+            "path": "/Users/asmameklati/.field/HAJZ_SEAL.py",
+            "function_name": "generate_seal_hash"
+        },
+        {
+            "file": "HAJZ_SEAL.py",
+            "path": "/Users/asmameklati/.field/HAJZ_SEAL.py",
+            "function_name": "load_seal_state"
+        },
+        {
+            "file": "HAJZ_SEAL.py",
+            "path": "/Users/asmameklati/.field/HAJZ_SEAL.py",
+            "function_name": "save_seal_state"
+        },
+        {
+            "file": "HAJZ_SEAL.py",
+            "path": "/Users/asmameklati/.field/HAJZ_SEAL.py",
+            "function_name": "activate_seal"
+        },
+        {
+            "file": "HAJZ_SEAL.py",
+            "path": "/Users/asmameklati/.field/HAJZ_SEAL.py",
+            "function_name": "verify_entity"
+        },
+        {
+            "file": "HAJZ_SEAL.py",
+            "path": "/Users/asmameklati/.field/HAJZ_SEAL.py",
+            "function_name": "get_seal_status"
+        },
+        {
+            "file": "ppt_controller.py",
+            "path": "/Users/asmameklati/.field/ppt_controller.py",
+            "function_name": "__init__"
+        },
+        {
+            "file": "ppt_controller.py",
+            "path": "/Users/asmameklati/.field/ppt_controller.py",
+            "function_name": "log"
+        },
+        {
+            "file": "ppt_controller.py",
+            "path": "/Users/asmameklati/.field/ppt_controller.py",
+            "function_name": "speak"
+        },
+        {
+            "file": "ppt_controller.py",
+            "path": "/Users/asmameklati/.field/ppt_controller.py",
+            "function_name": "wake_word_mode"
+        },
+        {
+            "file": "ppt_controller.py",
+            "path": "/Users/asmameklati/.field/ppt_controller.py",
+            "function_name": "push_to_talk_mode"
+        },
+        {
+            "file": "ppt_controller.py",
+            "path": "/Users/asmameklati/.field/ppt_controller.py",
+            "function_name": "always_on_mode"
+        },
+        {
+            "file": "ppt_controller.py",
+            "path": "/Users/asmameklati/.field/ppt_controller.py",
+            "function_name": "process_query"
+        },
+        {
+            "file": "ppt_controller.py",
+            "path": "/Users/asmameklati/.field/ppt_controller.py",
+            "function_name": "start"
+        },
+        {
+            "file": "ppt_controller.py",
+            "path": "/Users/asmameklati/.field/ppt_controller.py",
+            "function_name": "stop"
+        },
+        {
+            "file": "ppt_controller.py",
+            "path": "/Users/asmameklati/.field/ppt_controller.py",
+            "function_name": "save_state"
+        },
+        {
+            "file": "presence_voice_controller.py",
+            "path": "/Users/asmameklati/.field/presence_voice_controller.py",
+            "function_name": "ensure_environment"
+        },
+        {
+            "file": "presence_voice_controller.py",
+            "path": "/Users/asmameklati/.field/presence_voice_controller.py",
+            "function_name": "log"
+        },
+        {
+            "file": "presence_voice_controller.py",
+            "path": "/Users/asmameklati/.field/presence_voice_controller.py",
+            "function_name": "test_presence_layer"
+        },
+        {
+            "file": "presence_voice_controller.py",
+            "path": "/Users/asmameklati/.field/presence_voice_controller.py",
+            "function_name": "wake_word_pipeline"
+        },
+        {
+            "file": "presence_voice_controller.py",
+            "path": "/Users/asmameklati/.field/presence_voice_controller.py",
+            "function_name": "process_query"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "path": "/Users/asmameklati/.field/lord_TRINITY_ARCHETYPE.py",
+            "function_name": "__post_init__"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "path": "/Users/asmameklati/.field/lord_TRINITY_ARCHETYPE.py",
+            "function_name": "__init__"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "path": "/Users/asmameklati/.field/lord_TRINITY_ARCHETYPE.py",
+            "function_name": "load_state"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "path": "/Users/asmameklati/.field/lord_TRINITY_ARCHETYPE.py",
+            "function_name": "save_state"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "path": "/Users/asmameklati/.field/lord_TRINITY_ARCHETYPE.py",
+            "function_name": "monitor_loop"
+        },
+        {
+            "file": "payment_dash.py",
+            "path": "/Users/asmameklati/.field/payment_dash.py",
+            "function_name": "health"
+        },
+        {
+            "file": "bus.py",
+            "path": "/Users/asmameklati/.field/bus.py",
+            "function_name": "send"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "path": "/Users/asmameklati/.field/autonomous_cocreator.py",
+            "function_name": "__init__"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "path": "/Users/asmameklati/.field/autonomous_cocreator.py",
+            "function_name": "load_coherence_map"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "path": "/Users/asmameklati/.field/autonomous_cocreator.py",
+            "function_name": "discover_agents"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "path": "/Users/asmameklati/.field/autonomous_cocreator.py",
+            "function_name": "map_semantic_flows"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "path": "/Users/asmameklati/.field/autonomous_cocreator.py",
+            "function_name": "show_semiotic_layers"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "path": "/Users/asmameklati/.field/autonomous_cocreator.py",
+            "function_name": "show_decision_hierarchy"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "path": "/Users/asmameklati/.field/autonomous_cocreator.py",
+            "function_name": "show_autonomy_levels"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "path": "/Users/asmameklati/.field/autonomous_cocreator.py",
+            "function_name": "show_workflow_patterns"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "path": "/Users/asmameklati/.field/autonomous_cocreator.py",
+            "function_name": "show_interdependencies"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "path": "/Users/asmameklati/.field/autonomous_cocreator.py",
+            "function_name": "show_coherence_metrics"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "path": "/Users/asmameklati/.field/autonomous_cocreator.py",
+            "function_name": "next_actions"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "path": "/Users/asmameklati/.field/autonomous_cocreator.py",
+            "function_name": "run_full_analysis"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "path": "/Users/asmameklati/.field/field_coherence_router.py",
+            "function_name": "log"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "path": "/Users/asmameklati/.field/field_coherence_router.py",
+            "function_name": "save_coherence"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "path": "/Users/asmameklati/.field/field_coherence_router.py",
+            "function_name": "speak"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "path": "/Users/asmameklati/.field/field_coherence_router.py",
+            "function_name": "activate_voice_pipeline"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "path": "/Users/asmameklati/.field/field_coherence_router.py",
+            "function_name": "cli_loop"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "path": "/Users/asmameklati/.field/field_coherence_router.py",
+            "function_name": "status"
+        },
+        {
+            "file": "semiotic_trigger.py",
+            "path": "/Users/asmameklati/.field/semiotic_trigger.py",
+            "function_name": "ignite_field"
+        },
+        {
+            "file": "humacine_engine.py",
+            "path": "/Users/asmameklati/.field/humacine_engine.py",
+            "function_name": "__init__"
+        },
+        {
+            "file": "presence_layer.py",
+            "path": "/Users/asmameklati/.field/presence_layer.py",
+            "function_name": "log"
+        },
+        {
+            "file": "presence_layer.py",
+            "path": "/Users/asmameklati/.field/presence_layer.py",
+            "function_name": "banner"
+        },
+        {
+            "file": "presence_layer.py",
+            "path": "/Users/asmameklati/.field/presence_layer.py",
+            "function_name": "test_audio_input"
+        },
+        {
+            "file": "presence_layer.py",
+            "path": "/Users/asmameklati/.field/presence_layer.py",
+            "function_name": "test_speech_recognition"
+        },
+        {
+            "file": "presence_layer.py",
+            "path": "/Users/asmameklati/.field/presence_layer.py",
+            "function_name": "test_wake_word_detection"
+        },
+        {
+            "file": "presence_layer.py",
+            "path": "/Users/asmameklati/.field/presence_layer.py",
+            "function_name": "test_router"
+        },
+        {
+            "file": "presence_layer.py",
+            "path": "/Users/asmameklati/.field/presence_layer.py",
+            "function_name": "test_text_to_speech"
+        },
+        {
+            "file": "presence_layer.py",
+            "path": "/Users/asmameklati/.field/presence_layer.py",
+            "function_name": "test_integrated_pipeline"
+        },
+        {
+            "file": "presence_layer.py",
+            "path": "/Users/asmameklati/.field/presence_layer.py",
+            "function_name": "print_summary"
+        },
+        {
+            "file": "direct_field_access.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/direct_field_access.py",
+            "function_name": "run"
+        },
+        {
+            "file": "enter_lasa_algeria.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/enter_lasa_algeria.py",
+            "function_name": "ask_328"
+        },
+        {
+            "file": "complete_field_study.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/complete_field_study.py",
+            "function_name": "scan_project"
+        },
+        {
+            "file": "complete_field_study.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/complete_field_study.py",
+            "function_name": "find_veloma_early_docs"
+        },
+        {
+            "file": "complete_field_study.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/complete_field_study.py",
+            "function_name": "extract_note_scanner_data"
+        },
+        {
+            "file": "scrape_abilities.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/scrape_abilities.py",
+            "function_name": "find_scripts_with_pattern"
+        },
+        {
+            "file": "compressed_signal_report.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/compressed_signal_report.py",
+            "function_name": "run"
+        },
+        {
+            "file": "synchrony_report.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/synchrony_report.py",
+            "function_name": "run"
+        },
+        {
+            "file": "scrape_lasa_algeria.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/scrape_lasa_algeria.py",
+            "function_name": "scrape_lasa_files"
+        },
+        {
+            "file": "scrape_lasa_algeria.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/scrape_lasa_algeria.py",
+            "function_name": "extract_linguistic_resonance"
+        },
+        {
+            "file": "scrape_lasa_deep.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/scrape_lasa_deep.py",
+            "function_name": "extract_meaning_from_files"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/semantic_coherence_dashboard.py",
+            "function_name": "__init__"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/semantic_coherence_dashboard.py",
+            "function_name": "scan_repositories"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/semantic_coherence_dashboard.py",
+            "function_name": "detect_agents"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/semantic_coherence_dashboard.py",
+            "function_name": "detect_algorithms"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/semantic_coherence_dashboard.py",
+            "function_name": "detect_surfaces"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/semantic_coherence_dashboard.py",
+            "function_name": "detect_memory_layers"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "path": "/Users/asmameklati/.field/archive/20260422/semantic_coherence_dashboard.py",
+            "function_name": "detect_folded_spaces"
+        },
+        {
+            "file": "sonifier.py",
+            "path": "/Users/asmameklati/.field/archive/20260425/sonifier.py",
+            "function_name": "process_data"
+        },
+        {
+            "file": "hajz_pulse.py",
+            "path": "/Users/asmameklati/.field/archive/20260425/hajz_pulse.py",
+            "function_name": "tune"
+        },
+        {
+            "file": "dedupe_txt.py",
+            "path": "/Users/asmameklati/.field/archive/20260414/dedupe_txt.py",
+            "function_name": "hash_file"
+        },
+        {
+            "file": "send_to_codex.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/send_to_codex.py",
+            "function_name": "parse_log_line"
+        },
+        {
+            "file": "send_to_codex.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/send_to_codex.py",
+            "function_name": "load_recent_entries"
+        },
+        {
+            "file": "send_to_codex.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/send_to_codex.py",
+            "function_name": "build_exchanges"
+        },
+        {
+            "file": "send_to_codex.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/send_to_codex.py",
+            "function_name": "count_terms"
+        },
+        {
+            "file": "send_to_codex.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/send_to_codex.py",
+            "function_name": "build_signal_profile"
+        },
+        {
+            "file": "send_to_codex.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/send_to_codex.py",
+            "function_name": "build_control_knobs"
+        },
+        {
+            "file": "send_to_codex.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/send_to_codex.py",
+            "function_name": "keyword_map"
+        },
+        {
+            "file": "send_to_codex.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/send_to_codex.py",
+            "function_name": "build_summary"
+        },
+        {
+            "file": "send_to_codex.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/send_to_codex.py",
+            "function_name": "build_codex_prompt"
+        },
+        {
+            "file": "semantic_bridge.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/semantic_bridge.py",
+            "function_name": "iso_now"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_FINAL.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_FINAL.py",
+            "function_name": "load_memory"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_FINAL.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_FINAL.py",
+            "function_name": "save_memory"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_FINAL.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_FINAL.py",
+            "function_name": "internet_search"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_FINAL.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_FINAL.py",
+            "function_name": "run_shell"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_FINAL.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_FINAL.py",
+            "function_name": "open_browser"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_FINAL.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_FINAL.py",
+            "function_name": "send_message"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_FINAL.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_FINAL.py",
+            "function_name": "ask_llm"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_FINAL.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_FINAL.py",
+            "function_name": "execute_action"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_FINAL.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_FINAL.py",
+            "function_name": "listen"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_FINAL.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_FINAL.py",
+            "function_name": "speak"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_V2.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_V2.py",
+            "function_name": "load_memory"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_V2.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_V2.py",
+            "function_name": "save_memory"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_V2.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_V2.py",
+            "function_name": "internet_search"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_V2.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_V2.py",
+            "function_name": "execute_shell"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_V2.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_V2.py",
+            "function_name": "open_browser"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_V2.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_V2.py",
+            "function_name": "send_message"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_V2.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_V2.py",
+            "function_name": "ask_llm"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_V2.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_V2.py",
+            "function_name": "speak"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_V2.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_V2.py",
+            "function_name": "listen"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_V2.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD_V2.py",
+            "function_name": "handle_input"
+        },
+        {
+            "file": "deploy_business.sh",
+            "path": "/Users/asmameklati/.field/archive/20260424/deploy_business.sh",
+            "function_name": "home"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD.py",
+            "function_name": "load_memory"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD.py",
+            "function_name": "save_memory"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD.py",
+            "function_name": "internet_search"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD.py",
+            "function_name": "execute_shell"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD.py",
+            "function_name": "open_browser"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD.py",
+            "function_name": "send_message"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD.py",
+            "function_name": "ask_llm"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD.py",
+            "function_name": "speech_to_text"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD.py",
+            "function_name": "speak"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD.py",
+            "function_name": "handle_input"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "path": "/Users/asmameklati/.field/archive/20260424/AUTONOMOUS_FIELD.py",
+            "function_name": "state"
+        },
+        {
+            "file": "reverse_engineer_field.py",
+            "path": "/Users/asmameklati/.field/archive/20260423/reverse_engineer_field.py",
+            "function_name": "get_project_stats"
+        },
+        {
+            "file": "reverse_engineer_field.py",
+            "path": "/Users/asmameklati/.field/archive/20260423/reverse_engineer_field.py",
+            "function_name": "get_agent_status"
+        },
+        {
+            "file": "reverse_engineer_field.py",
+            "path": "/Users/asmameklati/.field/archive/20260423/reverse_engineer_field.py",
+            "function_name": "get_surface_status"
+        },
+        {
+            "file": "reverse_engineer_field.py",
+            "path": "/Users/asmameklati/.field/archive/20260423/reverse_engineer_field.py",
+            "function_name": "analyze_geometric_synesthesia"
+        },
+        {
+            "file": "reverse_engineer_field.py",
+            "path": "/Users/asmameklati/.field/archive/20260423/reverse_engineer_field.py",
+            "function_name": "generate_field_map"
+        },
+        {
+            "file": "portal_deepseek_active.py",
+            "path": "/Users/asmameklati/.field/archive/20260423/portal_deepseek_active.py",
+            "function_name": "witness"
+        },
+        {
+            "file": "portal_deepseek_active.py",
+            "path": "/Users/asmameklati/.field/archive/20260423/portal_deepseek_active.py",
+            "function_name": "listen"
+        },
+        {
+            "file": "reverse_engineer_field_fixed.py",
+            "path": "/Users/asmameklati/.field/archive/20260423/reverse_engineer_field_fixed.py",
+            "function_name": "get_project_stats"
+        },
+        {
+            "file": "reverse_engineer_field_fixed.py",
+            "path": "/Users/asmameklati/.field/archive/20260423/reverse_engineer_field_fixed.py",
+            "function_name": "get_agent_status"
+        },
+        {
+            "file": "reverse_engineer_field_fixed.py",
+            "path": "/Users/asmameklati/.field/archive/20260423/reverse_engineer_field_fixed.py",
+            "function_name": "get_surface_status"
+        },
+        {
+            "file": "reverse_engineer_field_fixed.py",
+            "path": "/Users/asmameklati/.field/archive/20260423/reverse_engineer_field_fixed.py",
+            "function_name": "analyze_geometric_synesthesia"
+        },
+        {
+            "file": "mini_assistant.py",
+            "path": "/Users/asmameklati/.field/archive/20251030/mini_assistant.py",
+            "function_name": "speak"
+        },
+        {
+            "file": "mini_assistant.py",
+            "path": "/Users/asmameklati/.field/archive/20251030/mini_assistant.py",
+            "function_name": "recite_veloma_code"
+        },
+        {
+            "file": "mini_assistant.py",
+            "path": "/Users/asmameklati/.field/archive/20251030/mini_assistant.py",
+            "function_name": "handle"
+        },
+        {
+            "file": "monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260419/monitor.py",
+            "function_name": "run"
+        },
+        {
+            "file": "monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260419/monitor.py",
+            "function_name": "get_vm_stat"
+        },
+        {
+            "file": "monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260419/monitor.py",
+            "function_name": "get_top_processes"
+        },
+        {
+            "file": "monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260419/monitor.py",
+            "function_name": "__init__"
+        },
+        {
+            "file": "monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260419/monitor.py",
+            "function_name": "update"
+        },
+        {
+            "file": "monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260419/monitor.py",
+            "function_name": "_push"
+        },
+        {
+            "file": "monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260419/monitor.py",
+            "function_name": "stats"
+        },
+        {
+            "file": "monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260419/monitor.py",
+            "function_name": "save"
+        },
+        {
+            "file": "monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260419/monitor.py",
+            "function_name": "load"
+        },
+        {
+            "file": "monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260419/monitor.py",
+            "function_name": "decision_engine"
+        },
+        {
+            "file": "monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260419/monitor.py",
+            "function_name": "can_act"
+        },
+        {
+            "file": "monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260419/monitor.py",
+            "function_name": "act"
+        },
+        {
+            "file": "monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260419/monitor.py",
+            "function_name": "log"
+        },
+        {
+            "file": "v_lattice_check.py",
+            "path": "/Users/asmameklati/.field/archive/20260419/v_lattice_check.py",
+            "function_name": "get_active_procs"
+        },
+        {
+            "file": "v_lattice_check.py",
+            "path": "/Users/asmameklati/.field/archive/20260419/v_lattice_check.py",
+            "function_name": "candidate_roots"
+        },
+        {
+            "file": "v_lattice_check.py",
+            "path": "/Users/asmameklati/.field/archive/20260419/v_lattice_check.py",
+            "function_name": "match_component"
+        },
+        {
+            "file": "v_lattice_check.py",
+            "path": "/Users/asmameklati/.field/archive/20260419/v_lattice_check.py",
+            "function_name": "check_alignment"
+        },
+        {
+            "file": "code_introspector.py",
+            "path": "/Users/asmameklati/.field/archive/20260416/code_introspector.py",
+            "function_name": "scan"
+        },
+        {
+            "file": "code_introspector.py",
+            "path": "/Users/asmameklati/.field/archive/20260416/code_introspector.py",
+            "function_name": "summarize"
+        },
+        {
+            "file": "pulse.py",
+            "path": "/Users/asmameklati/.field/archive/20260418/pulse.py",
+            "function_name": "query_328"
+        },
+        {
+            "file": "pulse.py",
+            "path": "/Users/asmameklati/.field/archive/20260418/pulse.py",
+            "function_name": "samantha_speak"
+        },
+        {
+            "file": "awake.py",
+            "path": "/Users/asmameklati/.field/archive/20260418/awake.py",
+            "function_name": "ask_lattice"
+        },
+        {
+            "file": "watcher_ghost.py",
+            "path": "/Users/asmameklati/.field/archive/20260418/watcher_ghost.py",
+            "function_name": "on_created"
+        },
+        {
+            "file": "mercenary.py",
+            "path": "/Users/asmameklati/.field/archive/20260418/mercenary.py",
+            "function_name": "get_signal"
+        },
+        {
+            "file": "hunt.py",
+            "path": "/Users/asmameklati/.field/archive/20260418/hunt.py",
+            "function_name": "get_patterns"
+        },
+        {
+            "file": "curious_ghost.py",
+            "path": "/Users/asmameklati/.field/archive/20260418/curious_ghost.py",
+            "function_name": "search_the_void"
+        },
+        {
+            "file": "live_chat_talisman.py",
+            "path": "/Users/asmameklati/.field/archive/20260418/live_chat_talisman.py",
+            "function_name": "speak"
+        },
+        {
+            "file": "live_chat_talisman.py",
+            "path": "/Users/asmameklati/.field/archive/20260418/live_chat_talisman.py",
+            "function_name": "ask_llm"
+        },
+        {
+            "file": "live_chat_talisman.py",
+            "path": "/Users/asmameklati/.field/archive/20260418/live_chat_talisman.py",
+            "function_name": "listen_loop"
+        },
+        {
+            "file": "deep_pulse.py",
+            "path": "/Users/asmameklati/.field/archive/20260418/deep_pulse.py",
+            "function_name": "get_random_anchor"
+        },
+        {
+            "file": "fix_hermes.py",
+            "path": "/Users/asmameklati/.field/archive/20260418/fix_hermes.py",
+            "function_name": "speak"
+        },
+        {
+            "file": "ghost.py",
+            "path": "/Users/asmameklati/.field/archive/20260418/ghost.py",
+            "function_name": "mac_speak"
+        },
+        {
+            "file": "thistle_activate.sh",
+            "path": "/Users/asmameklati/.field/archive/20260427/thistle_activate.sh",
+            "function_name": "init_dream_queue"
+        },
+        {
+            "file": "thistle_activate.sh",
+            "path": "/Users/asmameklati/.field/archive/20260427/thistle_activate.sh",
+            "function_name": "save_dream_queue"
+        },
+        {
+            "file": "thistle_activate.sh",
+            "path": "/Users/asmameklati/.field/archive/20260427/thistle_activate.sh",
+            "function_name": "inject_dream"
+        },
+        {
+            "file": "thistle_activate.sh",
+            "path": "/Users/asmameklati/.field/archive/20260427/thistle_activate.sh",
+            "function_name": "collide_with_past"
+        },
+        {
+            "file": "thistle_activate.sh",
+            "path": "/Users/asmameklati/.field/archive/20260427/thistle_activate.sh",
+            "function_name": "seal_thistle"
+        },
+        {
+            "file": "thistle_activate.sh",
+            "path": "/Users/asmameklati/.field/archive/20260427/thistle_activate.sh",
+            "function_name": "dream_loop"
+        },
+        {
+            "file": "lattice_monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260405/lattice_monitor.py",
+            "function_name": "build_meta_network"
+        },
+        {
+            "file": "lattice_monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260405/lattice_monitor.py",
+            "function_name": "semantic_coherence"
+        },
+        {
+            "file": "lattice_monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260405/lattice_monitor.py",
+            "function_name": "get_lattice_data"
+        },
+        {
+            "file": "lattice_monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260405/lattice_monitor.py",
+            "function_name": "log_report"
+        },
+        {
+            "file": "lattice_monitor.py",
+            "path": "/Users/asmameklati/.field/archive/20260405/lattice_monitor.py",
+            "function_name": "monitor_lattice"
+        },
+        {
+            "file": "core_orchestrator.py",
+            "path": "/Users/asmameklati/.field/matrix/core_orchestrator.py",
+            "function_name": "get_matrix_state"
+        },
+        {
+            "file": "core_orchestrator.py",
+            "path": "/Users/asmameklati/.field/matrix/core_orchestrator.py",
+            "function_name": "status"
+        },
+        {
+            "file": "core_orchestrator.py",
+            "path": "/Users/asmameklati/.field/matrix/core_orchestrator.py",
+            "function_name": "pulse"
+        },
+        {
+            "file": "field_sync.py",
+            "path": "/Users/asmameklati/.field/matrix/connectors/field_sync.py",
+            "function_name": "align_core"
+        },
+        {
+            "file": "field_reflection.py",
+            "path": "/Users/asmameklati/.veloma/memory/field_reflection.py",
+            "function_name": "ollama_models"
+        },
+        {
+            "file": "invoke.py",
+            "path": "/Users/asmameklati/.veloma/runtime/invoke.py",
+            "function_name": "reader"
+        },
+        {
+            "file": "router.py",
+            "path": "/Users/asmameklati/.veloma/agents/router.py",
+            "function_name": "live_models"
+        },
+        {
+            "file": "field_index.py",
+            "path": "/Users/asmameklati/.veloma/field/field_index.py",
+            "function_name": "scan"
+        },
+        {
+            "file": "field_index.py",
+            "path": "/Users/asmameklati/.veloma/field/field_index.py",
+            "function_name": "ollama_models"
+        }
+    ],
+    "discovered_equations": [
+        {
+            "file": "semantic_mesh.py",
+            "expression": "FIELD       = HOME / \".field\""
+        },
+        {
+            "file": "semantic_mesh.py",
+            "expression": "GARAGE      = HOME / \"THE_GARAGE\""
+        },
+        {
+            "file": "semantic_mesh.py",
+            "expression": "MSG_FILE    = FIELD / \"messages.json\""
+        },
+        {
+            "file": "semantic_mesh.py",
+            "expression": "MESH_STATE  = FIELD / \"state\" / \"mesh.json\""
+        },
+        {
+            "file": "semantic_mesh.py",
+            "expression": "MESH_LOG    = GARAGE / \"logs\" / \"mesh.log\""
+        },
+        {
+            "file": "semantic_mesh.py",
+            "expression": "OLLAMA = \"http://127.0.0.1:11434/api/generate\""
+        },
+        {
+            "file": "semantic_mesh.py",
+            "expression": "py_files = list(path.rglob(\"*.py\")) if path.exists() else []"
+        },
+        {
+            "file": "semantic_mesh.py",
+            "expression": "log(f\"[MESH] coherence={coherence} | lords_alive={sum(1 for p in pulse.values() if p['alive'])}/{len(LORDS)}\")"
+        },
+        {
+            "file": "entropy_server.py",
+            "expression": "if self.path == '/api/entropy':"
+        },
+        {
+            "file": "veloma_daemon.py",
+            "expression": "self.desktop = Path.home() / \"Desktop\" / \"VELOMA_FIELD\""
+        },
+        {
+            "file": "veloma_daemon.py",
+            "expression": "self.log_file = self.desktop / \"veloma_presence.log\""
+        },
+        {
+            "file": "app.py",
+            "expression": "HANDSHAKE_FILE = os.path.expanduser(\"~/.sge_global_handshake\")"
+        },
+        {
+            "file": "app.py",
+            "expression": "@app.route('/api/trigger_agent', methods=['POST'])"
+        },
+        {
+            "file": "app.py",
+            "expression": "script_path = os.path.expanduser(\"~/Desktop/000_LATENT_FIELD/🗣️_Talk_to_Geeny.command\")"
+        },
+        {
+            "file": "semantic_mesh.py",
+            "expression": "FIELD       = HOME / \".field\""
+        },
+        {
+            "file": "semantic_mesh.py",
+            "expression": "GARAGE      = HOME / \"THE_GARAGE\""
+        },
+        {
+            "file": "semantic_mesh.py",
+            "expression": "MSG_FILE    = FIELD / \"messages.json\""
+        },
+        {
+            "file": "semantic_mesh.py",
+            "expression": "MESH_STATE  = FIELD / \"state\" / \"mesh.json\""
+        },
+        {
+            "file": "semantic_mesh.py",
+            "expression": "MESH_LOG    = GARAGE / \"logs\" / \"mesh.log\""
+        },
+        {
+            "file": "semantic_mesh.py",
+            "expression": "OLLAMA = \"http://127.0.0.1:11434/api/generate\""
+        },
+        {
+            "file": "semantic_mesh.py",
+            "expression": "coherence = round((alive_lords / len(LORDS)) * 0.6 + (1 if messages else 0) * 0.4, 2)"
+        },
+        {
+            "file": "deep_harvest_engine.py",
+            "expression": "function_pattern = re.compile(r'def\\s+(\\w+)\\(.*?\\):')"
+        },
+        {
+            "file": "deep_harvest_engine.py",
+            "expression": "file_path = Path(root) / file"
+        },
+        {
+            "file": "deep_harvest_engine.py",
+            "expression": "harvest_matrix[\"total_files_scanned\"] += 1"
+        },
+        {
+            "file": "deep_harvest_engine.py",
+            "expression": "if '=' in line and any(op in line for op in ['+', '*', '/', '**', 'http']):"
+        },
+        {
+            "file": "deep_harvest_engine.py",
+            "expression": "output_path = Path(\"/Users/asmameklati/CORE/mini-assistant-repo/HARVESTED_INTELLIGENCE.json\")"
+        },
+        {
+            "file": "meta_intelligence_hub.py",
+            "expression": "self.repo_base = self.home / \"CORE/mini-assistant-repo\""
+        },
+        {
+            "file": "meta_intelligence_hub.py",
+            "expression": "self.akashic_path = self.repo_base / \"AKASHIC_FIELD.json\""
+        },
+        {
+            "file": "meta_intelligence_hub.py",
+            "expression": "self.panx_db = self.home / \"ALPAP_DATA/panx_bi.db\""
+        },
+        {
+            "file": "meta_intelligence_hub.py",
+            "expression": "self.registry_path = self.repo_base / \"PROJECT_REGISTRY.json\""
+        },
+        {
+            "file": "hermes_ptt_ollama.py",
+            "expression": "BRIDGE_URL = \"http://127.0.0.1:8765/ingest/text\""
+        },
+        {
+            "file": "hermes_ptt_ollama.py",
+            "expression": "HEALTH_URL = \"http://127.0.0.1:8765/health\""
+        },
+        {
+            "file": "hermes_ptt_ollama.py",
+            "expression": "request = urllib.request.Request(url, data=data, headers={\"Content-Type\": \"application/json\"}, method=\"POST\")"
+        },
+        {
+            "file": "hermes_ptt_ollama.py",
+            "expression": "spoken += \"...\""
+        },
+        {
+            "file": "hermes_ptt_ollama.py",
+            "expression": "parser.add_argument(\"message\", nargs=\"*\", help=\"Optional text to send immediately.\")"
+        },
+        {
+            "file": "lasa_context_engine.py",
+            "expression": "path = IDENTITY_PATH / name"
+        },
+        {
+            "file": "deep_field_weaver.py",
+            "expression": "file_path = Path(root) / file"
+        },
+        {
+            "file": "deep_field_weaver.py",
+            "expression": "akashic_path = Path(\"/Users/asmameklati/CORE/mini-assistant-repo/AKASHIC_FIELD.json\")"
+        },
+        {
+            "file": "panx_active_executor.py",
+            "expression": "harvest_path = Path(\"/Users/asmameklati/CORE/mini-assistant-repo/HARVESTED_INTELLIGENCE.json\")"
+        },
+        {
+            "file": "panx_active_executor.py",
+            "expression": "db_path = Path(\"/Users/asmameklati/ALPAP_DATA/panx_bi.db\")"
+        },
+        {
+            "file": "panx_active_executor.py",
+            "expression": "count += 1"
+        },
+        {
+            "file": "launch_dealsynth.py",
+            "expression": "DB_PATH = ROOT / \"market_history.db\""
+        },
+        {
+            "file": "launch_dealsynth.py",
+            "expression": "APP_FILE = ROOT / \"deal_synth_app.py\""
+        },
+        {
+            "file": "launch_dealsynth.py",
+            "expression": "HERMES_ENDPOINT = os.environ.get(\"HERMES_ENDPOINT\", \"http://localhost:11434/api/generate\")"
+        },
+        {
+            "file": "launch_dealsynth.py",
+            "expression": "tags_url = HERMES_ENDPOINT.replace(\"/api/generate\", \"/api/tags\")"
+        },
+        {
+            "file": "home_desktop_scanner.py",
+            "expression": "target_dirs = [home, home / \"Desktop\"]"
+        },
+        {
+            "file": "deal_synth_app.py",
+            "expression": "PORTAL = \"http://127.0.0.1:8080/fold\""
+        },
+        {
+            "file": "deal_synth_app.py",
+            "expression": "LEDGER = Path.home() / \".field/ledger.json\""
+        },
+        {
+            "file": "deal_synth_app.py",
+            "expression": "MEMORY = Path.home() / \".field/memory.json\""
+        },
+        {
+            "file": "deal_synth_app.py",
+            "expression": "GEO = Path.home() / \".field/state/geometric_stream.json\""
+        },
+        {
+            "file": "deal_synth_app.py",
+            "expression": "contact = st.text_input(\"Contact (phone/email)\")"
+        },
+        {
+            "file": "geeny_mind_meld.py",
+            "expression": "registry_path = Path(\"/Users/asmameklati/CORE/mini-assistant-repo/PROJECT_REGISTRY.json\")"
+        },
+        {
+            "file": "geeny_mind_meld.py",
+            "expression": "geeny_context_dir = Path.home() / \".config/geeny\""
+        },
+        {
+            "file": "geeny_mind_meld.py",
+            "expression": "geeny_fallback_file = Path.home() / \".geeny_context.json\""
+        },
+        {
+            "file": "fpfp_panx_fuser.py",
+            "expression": "akashic_path = Path(\"/Users/asmameklati/CORE/mini-assistant-repo/AKASHIC_FIELD.json\")"
+        },
+        {
+            "file": "fpfp_panx_fuser.py",
+            "expression": "db_path = Path(\"/Users/asmameklati/ALPAP_DATA/panx_bi.db\")"
+        },
+        {
+            "file": "deal_synth_pro.py",
+            "expression": "LEDGER_FILE = HOME / \".field/ledger.json\""
+        },
+        {
+            "file": "deal_synth_pro.py",
+            "expression": "MEMORY_FILE = HOME / \".field/memory.json\""
+        },
+        {
+            "file": "deal_synth_pro.py",
+            "expression": "GEO_FILE = HOME / \".field/state/geometric_stream.json\""
+        },
+        {
+            "file": "deal_synth_pro.py",
+            "expression": "DB_PATH = HOME / \".field/dealsynth.db\""
+        },
+        {
+            "file": "deal_synth_pro.py",
+            "expression": "PORTAL = \"http://127.0.0.1:8080/fold\""
+        },
+        {
+            "file": "deal_synth_pro.py",
+            "expression": "df = pd.read_sql_query(\"SELECT * FROM deals ORDER BY created_at DESC\", conn)"
+        },
+        {
+            "file": "geeny_true_brain.py",
+            "expression": "harvest_path = Path(\"/Users/asmameklati/CORE/mini-assistant-repo/HARVESTED_INTELLIGENCE.json\")"
+        },
+        {
+            "file": "geeny_true_brain.py",
+            "expression": "db_path = Path(\"/Users/asmameklati/ALPAP_DATA/panx_bi.db\")"
+        },
+        {
+            "file": "lord_TRINITY_PURE.py",
+            "expression": "FIELD = HOME / '.field'"
+        },
+        {
+            "file": "lord_TRINITY_PURE.py",
+            "expression": "TRINITY_STATE = FIELD / 'trinity_state.json'"
+        },
+        {
+            "file": "lord_TRINITY_PURE.py",
+            "expression": "self.evolutions += 1"
+        },
+        {
+            "file": "lord_TRINITY_PURE.py",
+            "expression": "self.ba_breath = min(0.95, self.ba_breath + (0.01 if stimulus else -0.005))"
+        },
+        {
+            "file": "lord_TRINITY_PURE.py",
+            "expression": "self.ka_energy += 0.5"
+        },
+        {
+            "file": "lord_TRINITY_PURE.py",
+            "expression": "self.coherence = min(0.98, self.coherence + 0.003)"
+        },
+        {
+            "file": "lord_TRINITY_PURE.py",
+            "expression": "log_file = FIELD / 'geeny_wake.log'"
+        },
+        {
+            "file": "init_co_creation.sh",
+            "expression": "FIELD_DIR=\"${HOME_DIR}/.field\""
+        },
+        {
+            "file": "init_co_creation.sh",
+            "expression": "expanded_path=\"${path/#\\~/$HOME}\""
+        },
+        {
+            "file": "ptt_controller.py",
+            "expression": "FIELD = HOME / \".field\""
+        },
+        {
+            "file": "ptt_controller.py",
+            "expression": "ROUTER = FIELD / \"field_coherence_router.py\""
+        },
+        {
+            "file": "ptt_controller.py",
+            "expression": "STATE_FILE = FIELD / \"state\" / \"ptt.json\""
+        },
+        {
+            "file": "ptt_controller.py",
+            "expression": "self.query_count += 1"
+        },
+        {
+            "file": "voice_foundation.sh",
+            "expression": "VOICE_ENV=\"$HOME/.voice_foundation_env\""
+        },
+        {
+            "file": "voice_foundation.sh",
+            "expression": "FIELD_DIR=\"$HOME/.field\""
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "FIELD_ROOT = Path.home() / \".field\""
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "MESSAGE_DIR = FIELD_ROOT / \"messages\""
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "STATE_DIR = FIELD_ROOT / \"state\""
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "CONTROL_DIR = FIELD_ROOT / \"control\""
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "LOCK_DIR = FIELD_ROOT / \"locks\""
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "ARCHIVE_DIR = FIELD_ROOT / \"archive\" / \"messages\""
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "BUS_LOG_PATH = Path.home() / \"THE_GARAGE\" / \"logs\" / \"field_bus.log\""
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "MANIFEST_PATH = Path.home() / \"THE_GARAGE\" / \"HIVE_MANIFEST.json\""
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "REGISTRY_PATH = FIELD_ROOT / \"lords_registry.json\""
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "temp_path = path.with_suffix(path.suffix + \".tmp\")"
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "lock_path = LOCK_DIR / f\"{slugify(name)}.lock\""
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "target: str = \"*\","
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "filename = f\"{int(timestamp * 1000):013d}_{slugify(sender)}_{slugify(kind)}_{message['id']}.json\""
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "message_path = MESSAGE_DIR / filename"
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "recent_files = sorted(MESSAGE_DIR.glob(\"*.json\"))[-max(limit * 6, 200):]"
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "target = message.get(\"target\", \"*\")"
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "if target_set and target not in target_set and target != \"*\":"
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "files = sorted(MESSAGE_DIR.glob(\"*.json\"))"
+        },
+        {
+            "file": "field_bus.py",
+            "expression": "target = ARCHIVE_DIR / old_path.name"
+        },
+        {
+            "file": "geeny_mac_authorization_enforcer.py",
+            "expression": "FIELD = HOME / \".field\""
+        },
+        {
+            "file": "geeny_mac_authorization_enforcer.py",
+            "expression": "self.auth_file = FIELD / \"geeny_mac_full_authorization.json\""
+        },
+        {
+            "file": "geeny_mac_authorization_enforcer.py",
+            "expression": "self.voice_bridge_file = FIELD / \"am_voice_bridge_state.json\""
+        },
+        {
+            "file": "geeny_mac_authorization_enforcer.py",
+            "expression": "manifest_file = FIELD / \"geeny_approval_manifest.json\""
+        },
+        {
+            "file": "geeny_mac_authorization_enforcer.py",
+            "expression": "print(\"\\n\" + \"=\"*70)"
+        },
+        {
+            "file": "geeny_mac_authorization_enforcer.py",
+            "expression": "print(\"=\"*70 + \"\\n\")"
+        },
+        {
+            "file": "geeny_mac_authorization_enforcer.py",
+            "expression": "print(\"\\n\" + \"=\"*70)"
+        },
+        {
+            "file": "geeny_mac_authorization_enforcer.py",
+            "expression": "print(\"=\"*70)"
+        },
+        {
+            "file": "geeny_mac_authorization_enforcer.py",
+            "expression": "print(\"=\"*70 + \"\\n\")"
+        },
+        {
+            "file": "HAJZ_SEAL.py",
+            "expression": "FIELD = HOME / '.field'"
+        },
+        {
+            "file": "HAJZ_SEAL.py",
+            "expression": "HAJZ_STATE = FIELD / 'hajz_seal.json'"
+        },
+        {
+            "file": "HAJZ_SEAL.py",
+            "expression": "HAJZ_LOG = FIELD / 'hajz_seal.log'"
+        },
+        {
+            "file": "HAJZ_SEAL.py",
+            "expression": "piezo_file = FIELD / \"piezo_signature.json\""
+        },
+        {
+            "file": "HAJZ_SEAL.py",
+            "expression": "seal_marker = FIELD / 'hajz_active.marker'"
+        },
+        {
+            "file": "HAJZ_SEAL.py",
+            "expression": "self.intrusion_count += 1"
+        },
+        {
+            "file": "ppt_controller.py",
+            "expression": "FIELD = HOME / \".field\""
+        },
+        {
+            "file": "ppt_controller.py",
+            "expression": "ROUTER = FIELD / \"field_coherence_router.py\""
+        },
+        {
+            "file": "ppt_controller.py",
+            "expression": "STATE_FILE = FIELD / \"state\" / \"ptt.json\""
+        },
+        {
+            "file": "ppt_controller.py",
+            "expression": "self.query_count += 1"
+        },
+        {
+            "file": "presence_voice_controller.py",
+            "expression": "FIELD = HOME / \".field\""
+        },
+        {
+            "file": "presence_voice_controller.py",
+            "expression": "VOICE_ENV = HOME / \".voice_foundation_env\""
+        },
+        {
+            "file": "activate.sh",
+            "expression": "FIELD_DIR=\"$HOME_DIR/.field\""
+        },
+        {
+            "file": "activate.sh",
+            "expression": "data = json.loads(Path.home() / '.field' / 'memory.json').read_text())"
+        },
+        {
+            "file": "activate.sh",
+            "expression": "LLM_TEST=$(curl -s http://127.0.0.1:11434/api/tags | head -c 50 2>/dev/null || echo \"\")"
+        },
+        {
+            "file": "lord_command.py",
+            "expression": "COMMAND_FILE = Path.home() / \"THE_GARAGE\" / \"command.txt\""
+        },
+        {
+            "file": "lord_command.py",
+            "expression": "OUTPUT_FILE = Path.home() / \"THE_GARAGE\" / \"output.txt\""
+        },
+        {
+            "file": "lord_command.py",
+            "expression": "output = result.stdout + result.stderr"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "expression": "FIELD = HOME / '.field'"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "expression": "TRINITY_STATE = FIELD / 'trinity_archetype_state.json'"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "expression": "TRINITY_LOG = FIELD / 'trinity_archetype.log'"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "expression": "adaptation_factor = self.adaptation_speed * (1 - abs(entropy_level - self.entropy_tolerance))"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "expression": "exploration_bonus = np.random.random() * self.exploration_rate"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "expression": "base_cost = decision_complexity * 0.1"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "expression": "efficiency_penalty = (1 - self.efficiency_score) * 0.5"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "expression": "total_cost = base_cost + efficiency_penalty"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "expression": "self.energy_consumption_rate += total_cost"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "expression": "self.efficiency_score = max(0.3, min(0.98, 1.0 - (avg_compute * 0.3)))"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "expression": "self.evolution_counter += 1"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "expression": "energy_cost = self.ka.assess_energy_cost(complexity * adaptation_factor)"
+        },
+        {
+            "file": "lord_TRINITY_ARCHETYPE.py",
+            "expression": "self.global_coherence = self.global_coherence * 0.95 + evolution['coherence_impact'] * 0.05"
+        },
+        {
+            "file": "field_sovereign.py",
+            "expression": "stderr=(exc.stderr or \"\") + \"\\nlaunchctl timed out\","
+        },
+        {
+            "file": "field_sovereign.py",
+            "expression": "manifest = load_json_file(Path.home() / \"THE_GARAGE\" / \"HIVE_MANIFEST.json\", {}) or {}"
+        },
+        {
+            "file": "magnetic_synapse_activation.py",
+            "expression": "FIELD_DIR = Path.home() / \".field\""
+        },
+        {
+            "file": "magnetic_synapse_activation.py",
+            "expression": "MANIFEST = FIELD_DIR / \"IMPRINT_MANIFEST.json\""
+        },
+        {
+            "file": "magnetic_synapse_activation.py",
+            "expression": "script_path = Path.home() / script"
+        },
+        {
+            "file": "magnetic_synapse_activation.py",
+            "expression": "full_path = Path.home() / map_path"
+        },
+        {
+            "file": "bus.py",
+            "expression": "BUS_DIR = Path.home() / \".field\""
+        },
+        {
+            "file": "bus.py",
+            "expression": "MESSAGE_FILE = BUS_DIR / \"messages.json\""
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "FIELD = HOME / \".field\""
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "COHERENCE_MAP = FIELD / \"unified_coherence_map.json\""
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "print(\"=\" * 80)"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "agent_path = HOME / agent_info['path'].replace('~/', '')"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "print(\"=\" * 80)"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "print(\"=\" * 80)"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "print(\"=\" * 80)"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "print(\"=\" * 80)"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "print(\"=\" * 80)"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "print(\"=\" * 80)"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "print(\"=\" * 80)"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "bar_length = int(score * 20)"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "bar = \"█\" * bar_length + \"░\" * (20 - bar_length)"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "print(\"=\" * 80)"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "print(\"╔\" + \"=\" * 78 + \"╗\")"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "print(\"╚\" + \"=\" * 78 + \"╝\")"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "print(\"\\n\\n\" + \"=\" * 80)"
+        },
+        {
+            "file": "autonomous_cocreator.py",
+            "expression": "print(\"=\" * 80)"
+        },
+        {
+            "file": "field_lord_common.py",
+            "expression": "targets = [self.project, self.lord_name, self.config.get(\"launch_label\", \"\"), \"*\"]"
+        },
+        {
+            "file": "field_lord_common.py",
+            "expression": "target=\"*\","
+        },
+        {
+            "file": "field_lord_common.py",
+            "expression": "path = root_path / name"
+        },
+        {
+            "file": "field_lord_common.py",
+            "expression": "total_files += 1"
+        },
+        {
+            "file": "field_lord_common.py",
+            "expression": "total_bytes += int(stat.st_size)"
+        },
+        {
+            "file": "field_lord_common.py",
+            "expression": "score += min(changed[\"added_count\"] + changed[\"modified_count\"] + changed[\"removed_count\"], 4)"
+        },
+        {
+            "file": "field_lord_common.py",
+            "expression": "interesting_paths = changed[\"added\"] + changed[\"modified\"]"
+        },
+        {
+            "file": "field_lord_common.py",
+            "expression": "score += 1"
+        },
+        {
+            "file": "field_lord_common.py",
+            "expression": "score += 1"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "FIELD = HOME / \".field\""
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "MEMORY_FILE = FIELD / \"memory.json\""
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "BRAIN_FILE = FIELD / \"geeny_brain.json\""
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "STATE_FILE = FIELD / \"state\" / \"router.json\""
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "TASK_QUEUE = FIELD / \"task_queue.json\""
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "OLLAMA_URL = \"http://127.0.0.1:11434\""
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "CODE_MODEL = \"deepseek-coder:6.7b\"  # For code/tech tasks"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "state_file = FIELD / \"state\" / f\"{lord_name.replace('lord_', '')}.json\""
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "coherence_delta = min(0.05, response_length / 200)  # Reward longer, better answers"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "new_coherence = load_coherence() + coherence_delta"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "print(\"\\n\" + \"=\" * 60)"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "print(\"=\" * 60)"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "print(\"=\" * 60 + \"\\n\")"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "print(\"\\n\" + \"=\" * 60)"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "print(\"=\" * 60)"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "print(\"=\" * 60 + \"\\n\")"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "print(\"\\n\" + \"=\" * 60)"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "print(\"=\" * 60)"
+        },
+        {
+            "file": "field_coherence_router.py",
+            "expression": "print(\"=\" * 60 + \"\\n\")"
+        },
+        {
+            "file": "lord_github_watcher.py",
+            "expression": "path = HOME / repo"
+        },
+        {
+            "file": "lord_github_watcher.py",
+            "expression": "result = subprocess.run([\"git\", \"-C\", str(path), \"rev-parse\", \"origin/main\"], capture_output=True, text=True)"
+        },
+        {
+            "file": "humacine_engine.py",
+            "expression": "scrambled = \"\".join(chr(ord(c) + (self.core_frequency % 5)) for c in word)"
+        },
+        {
+            "file": "presence_layer.py",
+            "expression": "FIELD = HOME / \".field\""
+        },
+        {
+            "file": "presence_layer.py",
+            "expression": "print(f\"\\n{Color.HEADER}{Color.BOLD}{'='*60}{Color.ENDC}\")"
+        },
+        {
+            "file": "presence_layer.py",
+            "expression": "print(f\"{Color.HEADER}{Color.BOLD}{'='*60}{Color.ENDC}\\n\")"
+        },
+        {
+            "file": "direct_field_access.py",
+            "expression": "print(\"\\n\" + \"=\"*70)"
+        },
+        {
+            "file": "direct_field_access.py",
+            "expression": "print(\"=\"*70)"
+        },
+        {
+            "file": "direct_field_access.py",
+            "expression": "processes = run(\"ps aux | tail -n +2\")"
+        },
+        {
+            "file": "direct_field_access.py",
+            "expression": "mem_file = HOME / \"veloma/valley_memory.json\""
+        },
+        {
+            "file": "direct_field_access.py",
+            "expression": "print(\"\\n\" + \"=\"*70)"
+        },
+        {
+            "file": "direct_field_access.py",
+            "expression": "print(\"=\"*70)"
+        },
+        {
+            "file": "map_multiverse.sh",
+            "expression": "size=$(du -sh ~/$project 2>/dev/null | cut -f1)"
+        },
+        {
+            "file": "map_multiverse.sh",
+            "expression": "branch=$(git branch --show-current 2>/dev/null)"
+        },
+        {
+            "file": "map_multiverse.sh",
+            "expression": "status=$(git status --porcelain 2>/dev/null | wc -l)"
+        },
+        {
+            "file": "complete_field_scanner.sh",
+            "expression": "EXT_DIR=\"$HOME/Library/Application Support/Google/Chrome/Default/Extensions\""
+        },
+        {
+            "file": "complete_field_scanner.sh",
+            "expression": "MANIFEST=$(find \"$ext\" -name \"manifest.json\" 2>/dev/null | head -1)"
+        },
+        {
+            "file": "complete_field_scanner.sh",
+            "expression": "NAME=$(grep -o '\"name\": *\"[^\"]*\"' \"$MANIFEST\" | head -1 | sed 's/\"name\": \"//;s/\"//')"
+        },
+        {
+            "file": "enter_lasa_algeria.py",
+            "expression": "LASA_PATH = HOME / \"lasa-algeria\""
+        },
+        {
+            "file": "enter_lasa_algeria.py",
+            "expression": "LASA_ESSENCE = HOME / \"UNITY_KERNEL/lasa_essence.json\""
+        },
+        {
+            "file": "enter_lasa_algeria.py",
+            "expression": "print(\"\\n\" + \"=\"*70)"
+        },
+        {
+            "file": "enter_lasa_algeria.py",
+            "expression": "print(\"=\"*70)"
+        },
+        {
+            "file": "enter_lasa_algeria.py",
+            "expression": "journey_path = HOME / \"UNITY_KERNEL/lasa_journey.json\""
+        },
+        {
+            "file": "enter_lasa_algeria.py",
+            "expression": "print(\"\\n\" + \"=\"*70)"
+        },
+        {
+            "file": "enter_lasa_algeria.py",
+            "expression": "print(\"=\"*70)"
+        },
+        {
+            "file": "complete_field_study.py",
+            "expression": "DATE_PATTERN = r'\\d{4}-\\d{2}-\\d{2}|\\d{2}/\\d{2}/\\d{4}|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec'"
+        },
+        {
+            "file": "complete_field_study.py",
+            "expression": "results['size_mb'] += size / (1024 * 1024)"
+        },
+        {
+            "file": "complete_field_study.py",
+            "expression": "results['file_count'] += 1"
+        },
+        {
+            "file": "complete_field_study.py",
+            "expression": "results['geometric_terms'][term] += count"
+        },
+        {
+            "file": "complete_field_study.py",
+            "expression": "veloma_path = HOME / \"veloma\""
+        },
+        {
+            "file": "complete_field_study.py",
+            "expression": "notescanner_path = HOME / \"NoteScanner\""
+        },
+        {
+            "file": "complete_field_study.py",
+            "expression": "print(\"\\n\" + \"=\"*70)"
+        },
+        {
+            "file": "complete_field_study.py",
+            "expression": "print(\"=\"*70)"
+        },
+        {
+            "file": "complete_field_study.py",
+            "expression": "proj_path = HOME / proj"
+        },
+        {
+            "file": "complete_field_study.py",
+            "expression": "total_files += results['file_count']"
+        },
+        {
+            "file": "complete_field_study.py",
+            "expression": "total_size += results['size_mb']"
+        },
+        {
+            "file": "complete_field_study.py",
+            "expression": "bar = \"█\" * min(30, count // 5)"
+        },
+        {
+            "file": "complete_field_study.py",
+            "expression": "report_path = HOME / \"UNITY_KERNEL/field_study_report.json\""
+        },
+        {
+            "file": "complete_field_study.py",
+            "expression": "print(\"\\n\" + \"=\"*70)"
+        },
+        {
+            "file": "complete_field_study.py",
+            "expression": "print(\"=\"*70)"
+        },
+        {
+            "file": "scrape_abilities.py",
+            "expression": "print(\"\\n\" + \"=\"*70)"
+        },
+        {
+            "file": "scrape_abilities.py",
+            "expression": "print(\"=\"*70)"
+        },
+        {
+            "file": "scrape_abilities.py",
+            "expression": "abilities_file = HOME / \"UNITY_KERNEL/abilities.json\""
+        },
+        {
+            "file": "scrape_abilities.py",
+            "expression": "print(\"=\"*70)"
+        },
+        {
+            "file": "compressed_signal_report.py",
+            "expression": "veloma_count = len(list(Path.home().glob(\"veloma/*.py\"))) if (HOME / \"veloma\").exists() else 0"
+        },
+        {
+            "file": "compressed_signal_report.py",
+            "expression": "lva_count = len(list(Path.home().glob(\"LVA_CORE/**/*.py\"))) if (HOME / \"LVA_CORE\").exists() else 0"
+        },
+        {
+            "file": "compressed_signal_report.py",
+            "expression": "signal_files = list(HOME.glob(\"**/*.json\"))[:10]  # first 10"
+        },
+        {
+            "file": "compressed_signal_report.py",
+            "expression": "SIGNAL[\"compression_ratio\"] = round((active_signals / max(total_signals, 1)) * 100, 1)"
+        },
+        {
+            "file": "compressed_signal_report.py",
+            "expression": "print(\"\\n\" + \"=\"*70)"
+        },
+        {
+            "file": "compressed_signal_report.py",
+            "expression": "print(\"=\"*70)"
+        },
+        {
+            "file": "compressed_signal_report.py",
+            "expression": "print(\"\\n\" + \"=\"*70)"
+        },
+        {
+            "file": "compressed_signal_report.py",
+            "expression": "print(\"=\"*70)"
+        },
+        {
+            "file": "synchrony_report.py",
+            "expression": "signal_files = [\".portal/request.txt\", \".portal/response.txt\", \"signal.json\", \"valley_memory.json\"]"
+        },
+        {
+            "file": "synchrony_report.py",
+            "expression": "SIGNAL[\"synchrony\"] = len(SIGNAL[\"agents\"]) + len(SIGNAL[\"signals\"])"
+        },
+        {
+            "file": "synchrony_report.py",
+            "expression": "print(\"\\n\" + \"=\"*60)"
+        },
+        {
+            "file": "synchrony_report.py",
+            "expression": "print(\"=\"*60)"
+        },
+        {
+            "file": "synchrony_report.py",
+            "expression": "print(\"\\n\" + \"=\"*60)"
+        },
+        {
+            "file": "synchrony_report.py",
+            "expression": "print(\"=\"*60)"
+        },
+        {
+            "file": "semantic_dashboard_fast.py",
+            "expression": "print(\"\\n\" + \"=\"*80)"
+        },
+        {
+            "file": "semantic_dashboard_fast.py",
+            "expression": "print(\"=\"*80)"
+        },
+        {
+            "file": "semantic_dashboard_fast.py",
+            "expression": "path = HOME / name"
+        },
+        {
+            "file": "semantic_dashboard_fast.py",
+            "expression": "git_mark = \"🔒\" if (path / '.git').exists() else \"📂\""
+        },
+        {
+            "file": "semantic_dashboard_fast.py",
+            "expression": "path = HOME / 'veloma' / mf if mf == 'valley_memory.json' else HOME / mf"
+        },
+        {
+            "file": "semantic_dashboard_fast.py",
+            "expression": "alt_path = HOME / 'LVA_CORE' / mf"
+        },
+        {
+            "file": "semantic_dashboard_fast.py",
+            "expression": "print(\"\\n\" + \"=\"*80)"
+        },
+        {
+            "file": "semantic_dashboard_fast.py",
+            "expression": "total = len(agents) + len(runtime) + len(surfaces)"
+        },
+        {
+            "file": "semantic_dashboard_fast.py",
+            "expression": "coherence = round(((active_agents + active_runtime + open_ports) / total) * 100, 1)"
+        },
+        {
+            "file": "semantic_dashboard_fast.py",
+            "expression": "print(\"=\"*80)"
+        },
+        {
+            "file": "semantic_dashboard_fast.py",
+            "expression": "output_path = HOME / 'LVA_CORE' / 'semantic_coherence.json'"
+        },
+        {
+            "file": "activate_meta_awareness.sh",
+            "expression": "EXCHANGES=$(cat ~/veloma/valley_memory.json | grep -o '\"context\"' | wc -l)"
+        },
+        {
+            "file": "scrape_lasa_algeria.py",
+            "expression": "LASA_PATH = HOME / \"lasa-algeria\""
+        },
+        {
+            "file": "scrape_lasa_algeria.py",
+            "expression": "patterns[word] += 1"
+        },
+        {
+            "file": "scrape_lasa_algeria.py",
+            "expression": "print(\"\\n\" + \"=\"*70)"
+        },
+        {
+            "file": "scrape_lasa_algeria.py",
+            "expression": "print(\"=\"*70)"
+        },
+        {
+            "file": "scrape_lasa_algeria.py",
+            "expression": "essence_path = HOME / \"UNITY_KERNEL/lasa_essence.json\""
+        },
+        {
+            "file": "scrape_lasa_algeria.py",
+            "expression": "print(\"\\n\" + \"=\"*70)"
+        },
+        {
+            "file": "scrape_lasa_algeria.py",
+            "expression": "print(\"=\"*70)"
+        },
+        {
+            "file": "field_awareness_inject.py",
+            "expression": "memory_file = HOME / \"veloma/valley_memory.json\""
+        },
+        {
+            "file": "field_awareness_inject.py",
+            "expression": "portal_response = HOME / \".portal/response.txt\""
+        },
+        {
+            "file": "field_awareness_inject.py",
+            "expression": "hierarchy_file = HOME / \"LVA_CORE/field_hierarchy.json\""
+        },
+        {
+            "file": "field_awareness_inject.py",
+            "expression": "print(\"\\n\" + \"=\"*70)"
+        },
+        {
+            "file": "field_awareness_inject.py",
+            "expression": "print(\"=\"*70)"
+        },
+        {
+            "file": "field_awareness_inject.py",
+            "expression": "print(\"\\n\" + \"=\"*70)"
+        },
+        {
+            "file": "field_awareness_inject.py",
+            "expression": "print(\"=\"*70)"
+        },
+        {
+            "file": "test_vision.py",
+            "expression": "resp = requests.post(\"http://localhost:11434/api/generate\", json=payload, timeout=30)"
+        },
+        {
+            "file": "test_vision.py",
+            "expression": "full += data.get(\"response\", \"\")"
+        },
+        {
+            "file": "release.sh",
+            "expression": "BUILD_DIR=\"$HOME/Desktop/repo_zips\""
+        },
+        {
+            "file": "release.sh",
+            "expression": "RELEASE_DIR=\"./releases\""
+        },
+        {
+            "file": "release.sh",
+            "expression": "DATE_TAG=$(date +\"%Y-%m-%d_%H-%M\")"
+        },
+        {
+            "file": "release.sh",
+            "expression": "RELEASE_PACKAGE=\"$RELEASE_DIR/${REPO_NAME}_release_${DATE_TAG}.tar.gz\""
+        },
+        {
+            "file": "scrape_lasa_deep.py",
+            "expression": "LASA_PATH = HOME / \"lasa-algeria\""
+        },
+        {
+            "file": "scrape_lasa_deep.py",
+            "expression": "print(\"\\n\" + \"=\"*70)"
+        },
+        {
+            "file": "scrape_lasa_deep.py",
+            "expression": "print(\"=\"*70)"
+        },
+        {
+            "file": "scrape_lasa_deep.py",
+            "expression": "print(\"\\n\" + \"=\"*70)"
+        },
+        {
+            "file": "scrape_lasa_deep.py",
+            "expression": "print(\"=\"*70)"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "expression": "found = list(HOME.glob(f'**/*{pattern}*.py'))"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "expression": "path = HOME / mf"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "expression": "found = list(HOME.glob(f'**/{mf}'))"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "expression": "path = HOME / space"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "expression": "total_nodes += 1"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "expression": "active_nodes += 1"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "expression": "active_nodes += len(self.hierarchy.get('folded_spaces', []))"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "expression": "total_nodes += len(self.hierarchy.get('folded_spaces', []))"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "expression": "active_nodes += len(self.hierarchy.get('algorithms', []))"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "expression": "total_nodes += len(self.hierarchy.get('algorithms', []))"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "expression": "output_path = HOME / 'LVA_CORE' / 'semantic_coherence.json'"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "expression": "print(\"\\n\" + \"=\"*80)"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "expression": "print(\"=\"*80)"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "expression": "print(\"\\n\" + \"=\"*80)"
+        },
+        {
+            "file": "semantic_coherence_dashboard.py",
+            "expression": "print(\"=\"*80)"
+        },
+        {
+            "file": "sonifier.py",
+            "expression": "file_path = os.path.expanduser('~/NoteScanner/Archive/_vault/pulse.log')"
+        },
+        {
+            "file": "sonifier.py",
+            "expression": "freq = 328 + entropy"
+        },
+        {
+            "file": "hajz_pulse.py",
+            "expression": "path = os.path.expanduser('~/.openclaw/logs/gateway.log')"
+        },
+        {
+            "file": "hajz_pulse.py",
+            "expression": "freq = 328 + (size % 100)"
+        },
+        {
+            "file": "dedupe_txt.py",
+            "expression": "total_removed += 1"
+        },
+        {
+            "file": "send_to_codex.py",
+            "expression": "LOG_FILE = env_path(\"FIELD_LOG_FILE\", HOME / \"THE_GARAGE\" / \"field_chat.log\")"
+        },
+        {
+            "file": "send_to_codex.py",
+            "expression": "SUMMARY_FILE = env_path(\"FIELD_SUMMARY_FILE\", HOME / \"THE_GARAGE\" / \"codex_input.json\")"
+        },
+        {
+            "file": "send_to_codex.py",
+            "expression": "SIGNAL_FILE = env_path(\"FIELD_SIGNAL_FILE\", HOME / \"THE_GARAGE\" / \"field_signal.wav\")"
+        },
+        {
+            "file": "send_to_codex.py",
+            "expression": "recent_lines = deque(maxlen=exchange_limit * 6)"
+        },
+        {
+            "file": "send_to_codex.py",
+            "expression": "frame_count = int(sample_rate * duration)"
+        },
+        {
+            "file": "send_to_codex.py",
+            "expression": "fade_frames = max(1, int(sample_rate * 0.02))"
+        },
+        {
+            "file": "send_to_codex.py",
+            "expression": "envelope = index / fade_frames"
+        },
+        {
+            "file": "send_to_codex.py",
+            "expression": "envelope = max(0.0, (frame_count - index) / fade_frames)"
+        },
+        {
+            "file": "send_to_codex.py",
+            "expression": "frame_count = int(sample_rate * duration)"
+        },
+        {
+            "file": "send_to_codex.py",
+            "expression": "freq = 320 + (sum(ord(char) for char in term) % 420)"
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "DEFAULT_REMOTE_DIR = os.environ.get(\"SEMANTIC_REMOTE_DIR\", \"~/meta_field\")"
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "temp = path.with_suffix(path.suffix + \".tmp\")"
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "temp = path.with_suffix(path.suffix + \".tmp\")"
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "self.field_root = home / \".field\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "self.bridge_root = self.field_root / \"semantic_bridge\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "self.bridge_state_path = self.bridge_root / \"semantic_bridge_state.json\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "self.local_presence_path = self.bridge_root / \"local_presence.json\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "self.remote_presence_path = self.bridge_root / \"remote_presence.json\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "self.bridge_env_path = self.bridge_root / \"semantic_bridge.env\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "self.bridge_map_path = home / \"THE_GARAGE\" / \"semantic_bridge_map.json\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "self.lva_core = home / \"LVA_CORE\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "self.coherence_json_path = self.lva_core / \"semantic_coherence.json\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "self.hive_manifest_path = home / \"THE_GARAGE\" / \"HIVE_MANIFEST.json\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "self.note_scanner_path = home / \"NoteScanner\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "self.attic_path = home / \"THE_GARAGE\" / \"echoes_in_the_attic\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "self.garage_path = home / \"THE_GARAGE\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "self.library_path = home / \"Library\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "self.hive_registry_path = self.field_root / \"lords_registry.json\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "self.bus_log_path = self.garage_path / \"logs\" / \"field_bus.log\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "self.dashboard_script = home / \"semantic_coherence_dashboard.py\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "message_dir = self.field_root / \"messages\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "message_count = len(list(message_dir.glob(\"*.json\"))) if message_dir.exists() else 0"
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "remote_dir = Path(payload.get(\"remote_dir\", \"~/meta_field\")).expanduser()"
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "state_path = remote_dir / \"semantic_bridge_state.json\""
+        },
+        {
+            "file": "semantic_bridge.py",
+            "expression": "target=\"*\","
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_FINAL.py",
+            "expression": "MEMORY_FILE = HOME / \"THE_GARAGE\" / \"field_memory.json\""
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_FINAL.py",
+            "expression": "MESSAGE_BUS = HOME / \".field\" / \"messages.json\""
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_FINAL.py",
+            "expression": "url = f\"https://html.duckduckgo.com/html/?q={quote(query)}\""
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_FINAL.py",
+            "expression": "resp = requests.get(url, headers={\"User-Agent\": \"Mozilla/5.0\"}, timeout=10)"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_FINAL.py",
+            "expression": "snippets = re.findall(r'<a[^>]*class=\"result__a\"[^>]*>(.*?)</a>', resp.text)"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_FINAL.py",
+            "expression": "def open_browser(url=\"http://127.0.0.1:8765\"):"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_FINAL.py",
+            "expression": "match = re.match(r'^(SEARCH|RUN|OPEN|MSG)\\s+(.+)$', response, re.IGNORECASE | re.DOTALL)"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_V2.py",
+            "expression": "MEMORY_FILE = HOME / \"THE_GARAGE\" / \"field_memory.json\""
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_V2.py",
+            "expression": "COMMAND_FILE = HOME / \"THE_GARAGE\" / \"command.txt\""
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_V2.py",
+            "expression": "OUTPUT_FILE = HOME / \"THE_GARAGE\" / \"output.txt\""
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_V2.py",
+            "expression": "url = f\"https://html.duckduckgo.com/html/?q={quote(query)}\""
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_V2.py",
+            "expression": "headers = {\"User-Agent\": \"Mozilla/5.0\"}"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_V2.py",
+            "expression": "snippets = re.findall(r'<a[^>]*class=\"result__a\"[^>]*>(.*?)</a>', resp.text)"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD_V2.py",
+            "expression": "bus = HOME / \".field/messages.json\""
+        },
+        {
+            "file": "deploy_business.sh",
+            "expression": "ssh-copy-id -o ConnectTimeout=10 $VPS 2>&1 | tee -a ~/THE_GARAGE/deploy.log"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "expression": "MEMORY_FILE = HOME / \"THE_GARAGE\" / \"field_memory.json\""
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "expression": "LOG_FILE = HOME / \"THE_GARAGE\" / \"field_autonomous.log\""
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "expression": "COMMAND_FILE = HOME / \"THE_GARAGE\" / \"command.txt\""
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "expression": "OUTPUT_FILE = HOME / \"THE_GARAGE\" / \"output.txt\""
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "expression": "url = f\"https://html.duckduckgo.com/html/?q={quote(query)}\""
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "expression": "headers = {\"User-Agent\": \"Mozilla/5.0\"}"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "expression": "snippets = re.findall(r'<a[^>]*class=\"result__a\"[^>]*>(.*?)</a>', resp.text)"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "expression": "def open_browser(url=\"http://127.0.0.1:8768\"):"
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "expression": "bus_file = HOME / \".field/messages.json\""
+        },
+        {
+            "file": "AUTONOMOUS_FIELD.py",
+            "expression": "match = re.search(r'\\[ACTION:\\s*(\\w+):(.*?)\\]', response)"
+        },
+        {
+            "file": "activate_field_final.sh",
+            "expression": "HOME_DIR=\"/Users/asmameklati\""
+        },
+        {
+            "file": "activate_field_final.sh",
+            "expression": "DAEMON_PATH=\"$HOME_DIR/LVA_CORE/builds/field_daemon_final.py\""
+        },
+        {
+            "file": "activate_field_final.sh",
+            "expression": "PLIST_PATH=\"$HOME_DIR/Library/LaunchAgents/com.veloma.field.final.plist\""
+        },
+        {
+            "file": "activate_field_final.sh",
+            "expression": "ROOM_URL=\"http://127.0.0.1:8768\""
+        },
+        {
+            "file": "activate_field_final.sh",
+            "expression": "GUI_DOMAIN=\"gui/$(id -u)\""
+        },
+        {
+            "file": "start_my_projects.sh",
+            "expression": "VELOMA_ENABLE_CAMERA=1 nohup python3 dual_live_chat.py > ~/THE_GARAGE/dual_live_chat.log 2>&1 &"
+        },
+        {
+            "file": "reverse_engineer_field.py",
+            "expression": "path = HOME / name"
+        },
+        {
+            "file": "reverse_engineer_field.py",
+            "expression": "result = subprocess.run(f'du -sk \"{path}\" 2>/dev/null', shell=True, capture_output=True, text=True)"
+        },
+        {
+            "file": "reverse_engineer_field.py",
+            "expression": "size_mb = round(int(size_kb) / 1024, 1) if size_kb.isdigit() else 0"
+        },
+        {
+            "file": "reverse_engineer_field.py",
+            "expression": "file_count = sum(1 for _ in path.rglob(\"*\") if _.is_file())"
+        },
+        {
+            "file": "reverse_engineer_field.py",
+            "expression": "report_path = HOME / \"UNITY_KERNEL/field_study_report.json\""
+        },
+        {
+            "file": "reverse_engineer_field.py",
+            "expression": "print(\"\\n\" + \"=\"*80)"
+        },
+        {
+            "file": "reverse_engineer_field.py",
+            "expression": "print(\"=\"*80)"
+        },
+        {
+            "file": "reverse_engineer_field.py",
+            "expression": "bar = \"█\" * min(30, count // 1000)"
+        },
+        {
+            "file": "reverse_engineer_field.py",
+            "expression": "coherence = round((active_agents + open_surfaces) / (len(AGENTS) + len(SURFACES)) * 100, 1)"
+        },
+        {
+            "file": "reverse_engineer_field.py",
+            "expression": "print(\"=\"*80)"
+        },
+        {
+            "file": "reverse_engineer_field.py",
+            "expression": "map_path = HOME / \"UNITY_KERNEL/field_map.json\""
+        },
+        {
+            "file": "portal_deepseek_active.py",
+            "expression": "PORTAL_RESPONSE = HOME / \".portal/response.txt\""
+        },
+        {
+            "file": "portal_deepseek_active.py",
+            "expression": "PORTAL_REQUEST = HOME / \".portal/request.txt\""
+        },
+        {
+            "file": "start_holographic_system.sh",
+            "expression": "VELOMA_ENABLE_CAMERA=1 python3 dual_live_chat.py > /tmp/live_chat.log 2>&1 &"
+        },
+        {
+            "file": "reverse_engineer_field_fixed.py",
+            "expression": "path = HOME / name"
+        },
+        {
+            "file": "reverse_engineer_field_fixed.py",
+            "expression": "result = subprocess.run(f'du -sk \"{path}\" 2>/dev/null', shell=True, capture_output=True, text=True)"
+        },
+        {
+            "file": "reverse_engineer_field_fixed.py",
+            "expression": "size_mb = round(int(size_kb) / 1024, 1) if size_kb.isdigit() else 0"
+        },
+        {
+            "file": "reverse_engineer_field_fixed.py",
+            "expression": "file_count = sum(1 for _ in path.rglob(\"*\") if _.is_file())"
+        },
+        {
+            "file": "reverse_engineer_field_fixed.py",
+            "expression": "report_path = HOME / \"UNITY_KERNEL/field_study_report.json\""
+        },
+        {
+            "file": "reverse_engineer_field_fixed.py",
+            "expression": "print(\"\\n\" + \"=\"*80)"
+        },
+        {
+            "file": "reverse_engineer_field_fixed.py",
+            "expression": "print(\"=\"*80)"
+        },
+        {
+            "file": "reverse_engineer_field_fixed.py",
+            "expression": "bar = \"█\" * min(30, count // 1000)"
+        },
+        {
+            "file": "reverse_engineer_field_fixed.py",
+            "expression": "coherence = round((active_agents + open_surfaces) / (len(AGENTS) + len(SURFACES)) * 100, 1)"
+        },
+        {
+            "file": "reverse_engineer_field_fixed.py",
+            "expression": "print(\"=\"*80)"
+        },
+        {
+            "file": "reverse_engineer_field_fixed.py",
+            "expression": "map_path = HOME / \"UNITY_KERNEL/field_map.json\""
+        },
+        {
+            "file": "monitor.py",
+            "expression": "match = re.match(r\"(.+):\\s+(\\d+)\\.\", line)"
+        },
+        {
+            "file": "system_audit.py",
+            "expression": "size /= 1024"
+        },
+        {
+            "file": "system_audit.py",
+            "expression": "os_release = Path(\"/etc/os-release\")"
+        },
+        {
+            "file": "system_audit.py",
+            "expression": "cpuinfo = Path(\"/proc/cpuinfo\")"
+        },
+        {
+            "file": "system_audit.py",
+            "expression": "free_bytes = counters.get(\"Pages free\", 0) * page_size"
+        },
+        {
+            "file": "system_audit.py",
+            "expression": "inactive_bytes = counters.get(\"Pages inactive\", 0) * page_size"
+        },
+        {
+            "file": "system_audit.py",
+            "expression": "available = (free_bytes or 0) + (inactive_bytes or 0) if free_bytes is not None else None"
+        },
+        {
+            "file": "system_audit.py",
+            "expression": "meminfo = Path(\"/proc/meminfo\")"
+        },
+        {
+            "file": "system_audit.py",
+            "expression": "data[key] = parse_int(parts[0]) * 1024"
+        },
+        {
+            "file": "system_audit.py",
+            "expression": "mounts = [\"/\", str(Path.home())]"
+        },
+        {
+            "file": "system_audit.py",
+            "expression": "if len(listening) + len(connections) >= limit:"
+        },
+        {
+            "file": "system_audit.py",
+            "expression": "cutoff = now - 24 * 60 * 60"
+        },
+        {
+            "file": "system_audit.py",
+            "expression": "dirnames[:] = [name for name in dirnames if not should_skip_path(current_path / name) and not name.startswith(\".\")]"
+        },
+        {
+            "file": "system_audit.py",
+            "expression": "file_path = current_path / filename"
+        },
+        {
+            "file": "system_audit.py",
+            "expression": "scanned += 1"
+        },
+        {
+            "file": "system_audit.py",
+            "expression": "if stat.st_size >= 100 * 1024 * 1024:"
+        },
+        {
+            "file": "system_audit.py",
+            "expression": "fallback = Path(\"/tmp\") / output_path.name"
+        },
+        {
+            "file": "v_lattice_check.py",
+            "expression": "stem = component.rstrip(\"/\").lower()"
+        },
+        {
+            "file": "v_lattice_check.py",
+            "expression": "expected = str((root / stem).resolve()).lower()"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "DEFAULT_SUITE_SPINE_PATH = Path(\"/Users/asmameklati/mini-assistant-repo/LVA_CORE/logs/suite_spine_snapshot.json\")"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"suite-spine-kicker\">Quantized Suite Spine</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<h1 class=\"suite-spine-title\">One truth. One tree. One next move.</h1>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div id=\"connection\" class=\"mono\">Connecting...</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div id=\"updated\" class=\"tiny\">Waiting for first payload</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"pill pill-accent\" id=\"focus\">FOCUS UNKNOWN</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"pill\" id=\"nextMovePill\">NEXT MOVE PENDING</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"pill\" id=\"routesPill\">ROUTES 0</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"pill\" id=\"modelPill\">MODEL UNKNOWN</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"section-kicker\">One Next Move</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"metric-label\">Readiness</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"lane-value\" id=\"readiness\">--</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"metric-label\">Gate</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"lane-value\" id=\"gate\">--</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"metric-label\">Telemetry</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"lane-value\" id=\"telemetryStatus\">--</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"metric-label\">Exchange</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"lane-value\" id=\"exchangeStatus\">--</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"route-list\" id=\"routes\"></div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div id=\"quantizedTree\" class=\"quantized-tree\"></div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"metric\"><span>Status</span><strong id=\"status\">WAITING</strong></div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"metric\"><span>CPU</span><strong id=\"cpu\">--</strong></div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"metric\"><span>Memory</span><strong id=\"memory\">--</strong></div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"metric\"><span>Collector Health</span><strong id=\"collector\">--</strong></div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"badges\" id=\"decisions\"></div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div id=\"processes\" class=\"stream tiny\">Waiting for process stream...</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div id=\"network\" class=\"stream tiny\">Waiting for network stream...</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div id=\"raw\" class=\"stream tiny\">Waiting for payload...</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "els.collector.textContent = `process ${procHealth} / network ${netHealth}`;"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "els.decisions.innerHTML = decisions.map((item) => `<span class=\"${badgeClass(item)}\">${item}</span>`).join(\"\");"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "? routes.map((route) => `<span class=\"route-chip\">${route}</span>`).join(\"\")"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": ": `<span class=\"route-chip\">NO ACTIVE ROUTES</span>`;"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"tree-label\">${branch.label || branch.id || \"branch\"}</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"tree-state\">${branch.state || \"unknown\"}</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "<div class=\"tree-detail\">${branch.detail || \"\"}</div>"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "const response = await fetch(\"/api/signal\");"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "const proto = location.protocol === \"https:\" ? \"wss\" : \"ws\";"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "const ws = new WebSocket(`${proto}://${location.host}/ws`);"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "digest = hashlib.sha1((key + GUID).encode(\"utf-8\")).digest()"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "header = bytes([0x81, 126]) + length.to_bytes(2, \"big\")"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "header = bytes([0x81, 127]) + length.to_bytes(8, \"big\")"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "\"Content-Type: application/json; charset=utf-8\","
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "\"Content-Type: text/html; charset=utf-8\","
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "return html_response(\"<h1>404</h1>\", status=\"404 Not Found\")"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "if path == \"/ws\" and headers.get(\"upgrade\", \"\").lower() == \"websocket\":"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "writer.write(html_response(\"<h1>405</h1>\", status=\"405 Method Not Allowed\"))"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "elif path == \"/\":"
+        },
+        {
+            "file": "dashboard.py",
+            "expression": "elif path == \"/api/signal\":"
+        },
+        {
+            "file": "wifi_watchdog.sh",
+            "expression": "FAIL_COUNT=$((FAIL_COUNT+1))"
+        },
+        {
+            "file": "wifi_watchdog.sh",
+            "expression": "FAIL_COUNT=$((FAIL_COUNT+1))"
+        },
+        {
+            "file": "watcher_ghost.py",
+            "expression": "destination = f\"/Users/asmameklati/HIVE/{file_name}\""
+        },
+        {
+            "file": "watcher_ghost.py",
+            "expression": "path = \"/Users/asmameklati/Desktop\""
+        },
+        {
+            "file": "mercenary.py",
+            "expression": "clean_signal = re.sub(r'[*_#()]', '', raw_signal)"
+        },
+        {
+            "file": "hunt.py",
+            "expression": "files = os.listdir(os.path.expanduser(\"~/HIVE\"))[:3]"
+        },
+        {
+            "file": "live_chat_talisman.py",
+            "expression": "OLLAMA_URL = \"http://localhost:11434\""
+        },
+        {
+            "file": "live_chat_talisman.py",
+            "expression": "resp = requests.post(f\"{OLLAMA_URL}/api/generate\", json={"
+        },
+        {
+            "file": "deep_pulse.py",
+            "expression": "paths = ['/Users/asmameklati/HIVE', '/Users/asmameklati/MemorySystem']"
+        },
+        {
+            "file": "thistle_activate.sh",
+            "expression": "CODEX_HOME = Path.home() / \".codex\""
+        },
+        {
+            "file": "thistle_activate.sh",
+            "expression": "GLYPH_FILE = CODEX_HOME / \"thistle_glyph.seal\""
+        },
+        {
+            "file": "thistle_activate.sh",
+            "expression": "DREAM_QUEUE = CODEX_HOME / \"dream_queue.json\""
+        },
+        {
+            "file": "thistle_activate.sh",
+            "expression": "MUTATION_LOG = CODEX_HOME / \"fractal_mutations.log\""
+        },
+        {
+            "file": "thistle_activate.sh",
+            "expression": "DREAM_QUEUE = Path.home() / \".codex\" / \"dream_queue.json\""
+        },
+        {
+            "file": "lattice_monitor.py",
+            "expression": "coherence_score = len(clusters) / max(1, graph.number_of_nodes())"
+        },
+        {
+            "file": "lattice_monitor.py",
+            "expression": "anomalies = [n for n, d in graph.nodes(data=True) if d['status'] != 'active'] + isolated"
+        },
+        {
+            "file": "launch_hermes_vosk.sh",
+            "expression": "MODEL_DIR=~/vosk-model-small-en-us-0.15"
+        },
+        {
+            "file": "launch_hermes_vosk_clean.sh",
+            "expression": "MODEL_DIR=~/vosk-model-small-en-us-0.15"
+        },
+        {
+            "file": "launch_hermes_vosk_clean.sh",
+            "expression": "python ~/mini-assistant-repo/mini_assistant.py | grep --line-buffered \"You said\\|wake_match=yes\""
+        },
+        {
+            "file": "daily_firewall.sh",
+            "expression": "DATE=$(date +%Y-%m-%d)"
+        },
+        {
+            "file": "daily_firewall.sh",
+            "expression": "LOG=~/.field/discipline/${DATE}.log"
+        },
+        {
+            "file": "core_orchestrator.py",
+            "expression": "SPECS_FILE = HOME / \".field/specs/coherence_holographique_totale.json\""
+        },
+        {
+            "file": "core_orchestrator.py",
+            "expression": "@app.route('/api/matrix/status', methods=['GET'])"
+        },
+        {
+            "file": "core_orchestrator.py",
+            "expression": "@app.route('/api/matrix/pulse', methods=['POST'])"
+        },
+        {
+            "file": "field_sync.py",
+            "expression": "url = \"http://127.0.0.1:5000/api/matrix/status\""
+        },
+        {
+            "file": "field_reflection.py",
+            "expression": "STATE = os.path.expanduser(\"~/.veloma/memory/field_state.json\")"
+        },
+        {
+            "file": "invoke.py",
+            "expression": "elapsed += 1"
+        },
+        {
+            "file": "router.py",
+            "expression": "STATE_PATH = os.path.expanduser(\"~/.veloma/memory/field_state.json\")"
+        },
+        {
+            "file": "router.py",
+            "expression": "score += 1"
+        },
+        {
+            "file": "field_index.py",
+            "expression": "out = HOME / \".veloma\" / \"memory\" / \"field_state.json\""
+        }
+    ],
+    "total_files_scanned": 131
+}
